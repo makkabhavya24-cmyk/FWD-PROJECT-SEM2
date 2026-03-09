@@ -1,0 +1,82 @@
+/* CO1 – Internet Fundamentals, HTML & Introductory CSS Styling */
+
+body{
+    font-family: Arial;
+    background: linear-gradient(135deg,#c7d2fe,#fbcfe8);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+}
+
+/* CO2 – HTML Forms, Semantic Tags & Comprehensive CSS Layouts */
+
+.login-box{
+    background:white;
+    padding:30px;
+    width:350px;
+    border-radius:12px;
+    box-shadow:0 10px 30px rgba(0,0,0,0.1);
+}
+
+.container{
+    background:white;
+    width:420px;
+    padding:30px;
+    border-radius:12px;
+    box-shadow:0 10px 30px rgba(0,0,0,0.1);
+    display:none;
+}
+
+h2{
+text-align:center;
+}
+
+label{
+font-weight:bold;
+}
+
+input,select{
+width:100%;
+padding:8px;
+margin:8px 0 15px 0;
+border-radius:8px;
+border:1px solid #ccc;
+}
+
+button{
+width:100%;
+padding:10px;
+border-radius:8px;
+border:none;
+font-weight:bold;
+cursor:pointer;
+background:#6366f1;
+color:white;
+}
+
+/* CO2 – HTML Forms, Semantic Tags & Comprehensive CSS Layouts */
+
+button:hover{
+opacity:0.9;
+}
+
+.progress{
+height:18px;
+background:#eee;
+border-radius:10px;
+margin-top:15px;
+}
+
+/* CO2 – HTML Forms, Semantic Tags & Comprehensive CSS Layouts */
+
+.progress-bar{
+height:100%;
+width:0%;
+border-radius:10px;
+transition:0.4s;
+}
+
+.result{
+margin-top:20px;
+}
